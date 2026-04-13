@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ব্যাংক অ্যাকাউন্ট তথ্য</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0f1117;
+    color: #e2e8f0;
+    font-family: 'Tiro Bangla', serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+    background-image: radial-gradient(ellipse at 20% 20%, #1a2744 0%, transparent 50%),
+                      radial-gradient(ellipse at 80% 80%, #1a1a2e 0%, transparent 50%);
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 1.6rem;
+    letter-spacing: 0.05em;
+    color: #94a3c8;
+    margin-bottom: 8px;
+    font-weight: 400;
+  }
+
+  .subtitle {
+    text-align: center;
+    font-size: 0.75rem;
+    font-family: 'JetBrains Mono', monospace;
+    color: #475569;
+    margin-bottom: 36px;
+    letter-spacing: 0.1em;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    margin-bottom: 32px;
+  }
+
+  .section-title {
+    font-size: 0.7rem;
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #3b82f6;
+    border-left: 3px solid #3b82f6;
+    padding-left: 10px;
+    margin-bottom: 12px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 0.88rem;
+  }
+
+  thead tr {
+    background: #1e2536;
+  }
+
+  thead th {
+    padding: 12px 16px;
+    text-align: left;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: #64748b;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  tbody tr {
+    background: #131720;
+    border-bottom: 1px solid #1e2536;
+    transition: background 0.15s;
+  }
+
+  tbody tr:hover {
+    background: #1a2035;
+  }
+
+  tbody td {
+    padding: 13px 16px;
+    vertical-align: middle;
+  }
+
+  .bank-name {
+    font-weight: 600;
+    color: #cbd5e1;
+    white-space: nowrap;
+  }
+
+  .acc-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    color: #60a5fa;
+    letter-spacing: 0.05em;
+  }
+
+  .note {
+    font-size: 0.78rem;
+    color: #f59e0b;
+    background: #1f1a0d;
+    border: 1px solid #78350f44;
+    border-radius: 4px;
+    padding: 2px 8px;
+    display: inline-block;
+  }
+
+  .note.plain {
+    color: #86efac;
+    background: #0d1f14;
+    border-color: #16532444;
+  }
+
+  /* Card table */
+  .card-table tbody td:first-child { color: #94a3c8; }
+
+  .card-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    color: #c084fc;
+    letter-spacing: 0.1em;
+  }
+
+  /* Credential table */
+  .cred-label { color: #94a3c8; font-size: 0.82rem; }
+  .cred-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    color: #34d399;
+    letter-spacing: 0.05em;
+  }
+
+  /* Dutch-Bangla special row */
+  .dutch-row td:first-child { color: #f97316 !important; font-weight: 600; }
+
+  .footer {
+    text-align: center;
+    margin-top: 40px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    color: #334155;
+    letter-spacing: 0.1em;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>🏦 ব্যাংক অ্যাকাউন্ট তথ্য</h1>
+  <p class="subtitle">PERSONAL BANKING RECORDS</p>
+
+  <!-- ── ACCOUNTS ── -->
+  <div class="section">
+    <div class="section-title">অ্যাকাউন্ট নম্বর</div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>ব্যাংক</th>
+          <th>অ্যাকাউন্ট নম্বর</th>
+          <th>নোট</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>০১</td>
+          <td class="bank-name">Trust Bank</td>
+          <td class="acc-number">00850466000236</td>
+          <td><span class="note">পেঁচানো</span></td>
+        </tr>
+        <tr>
+          <td>০২</td>
+          <td class="bank-name">Midland Bank</td>
+          <td class="acc-number">0032-1360000652</td>
+          <td><span class="note">পেঁচানো</span></td>
+        </tr>
+        <tr>
+          <td>০৩</td>
+          <td class="bank-name">Prime Bank</td>
+          <td class="acc-number">2189214011114</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>০৪</td>
+          <td class="bank-name">Brac Bank</td>
+          <td class="acc-number">1060131620001</td>
+          <td><span class="note plain">বাংলা</span></td>
+        </tr>
+        <tr>
+          <td>০৫</td>
+          <td class="bank-name">NRBC Bank</td>
+          <td class="acc-number">502231400000131</td>
+          <td><span class="note">পেঁচানো</span></td>
+        </tr>
+        <tr>
+          <td>০৬</td>
+          <td class="bank-name">Prime Now</td>
+          <td class="acc-number">2901225001441</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ── DUTCH-BANGLA ── -->
+  <div class="section">
+    <div class="section-title">Dutch-Bangla Bank</div>
+    <table>
+      <thead>
+        <tr>
+          <th>ব্যাংক</th>
+          <th>অ্যাকাউন্ট নম্বর</th>
+          <th>ব্যালেন্স তথ্য</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="dutch-row">
+          <td>Dutch-Bangla Bank</td>
+          <td class="acc-number">1697348733656</td>
+          <td class="acc-number">৳ ৩৬৩৮ = ৯৩৬০</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ── CARDS ── -->
+  <div class="section">
+    <div class="section-title">কার্ড নম্বর</div>
+    <table class="card-table">
+      <thead>
+        <tr>
+          <th>ব্যাংক</th>
+          <th>কার্ড নম্বর</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="bank-name">NRBC Card</td>
+          <td class="card-number">4531 4310 1195 3228</td>
+        </tr>
+        <tr>
+          <td class="bank-name">Prime Bank Card</td>
+          <td class="card-number">5155 8503 1318 2230</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ── CREDENTIALS ── -->
+  <div class="section">
+    <div class="section-title">লগইন তথ্য — Prime Now</div>
+    <table>
+      <thead>
+        <tr>
+          <th>সেবা</th>
+          <th>ব্যবহারকারী</th>
+          <th>পাসওয়ার্ড</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="bank-name">Prime Now</td>
+          <td class="cred-value">2681118</td>
+          <td class="cred-value">9</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">⚠ &nbsp; CONFIDENTIAL — KEEP SECURE &nbsp; ⚠</div>
+
+</div>
+</body>
+</html>
